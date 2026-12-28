@@ -1,0 +1,214 @@
+/*---======General styling=====---*/
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-image: url('pics3 edit.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* ===== Header Logo Styling ===== */
+.header-logo {
+  max-width: 130px; /* Perfectly sizes the shield icon */
+  height: auto;
+  margin-bottom: 15px;
+  filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3)); /* Adds depth over the background */
+  transition: transform 0.3s ease;
+}
+
+.header-logo:hover {
+  transform: scale(1.04); /* Subtle interactive pop when hovered */
+}
+
+/* ===== Header ===== */
+header {
+  /* Changed to a semi-transparent gradient so the background image subtly peeks through */
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.8), rgba(0, 86, 179, 0.8));
+  color: rgba(236, 201, 0, 0.856);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: clamp(28px, 5vw, 45px);
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav ul li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/*=====section=======*/
+section {
+  max-width: 1200px; /* Fixed from 9000px to standard desktop layout width */
+  margin: 60px auto;
+  margin-bottom: 40px;
+  padding: 40px 20px;
+  /* Removed the solid blue background so your cards float elegantly over the wallpaper */
+  background: transparent; 
+}
+
+section h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: white;
+  text-align: center;
+  /* Added text shadow to ensure the white header stands out clearly against any light parts of the image */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); 
+}
+
+/*=====about section====*/
+#about {
+  text-align: center;
+}
+
+.about-card {
+  /* Glassmorphism Effect */
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.about-card h3 {
+  color: #fff; /* Changed to white so it contrasts beautifully against the glass look */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 15px;
+}
+
+.about-card p {
+  font-size: 16px;
+  color: #fff; /* Changed to white for clean readability over the dark parts of your image */
+  margin-bottom: 20px;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.3); /* Becomes slightly less transparent on hover */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Fixed selector from #about p1 to standard paragraph p */
+#about p {
+  text-align: center;
+  font-size: 18px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/*====services section====*/
+#services {
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.services-card {
+  /* Glassmorphism Effect */
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.services-card h3 {
+  color: #fff; /* Changed to white for visibility */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 15px;
+}
+
+.services-card p {
+  font-size: 16px;
+  color: #fff; /* Changed to white for visibility */
+  margin-bottom: 20px;
+}
+
+.services-card .btn {
+  display: inline-block;
+  background: #007BFF;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.services-card .btn:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+.services-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Fixed selector from #services p1 to standard paragraph p */
+#services p {
+  text-align: center;
+  font-size: 18px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+/*====gallery section====*/
